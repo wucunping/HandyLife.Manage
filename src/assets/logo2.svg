@@ -1,0 +1,71 @@
+<svg width="500" height="500" viewBox="0 0 500 500" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- 定义颜色 -->
+    <style>
+      .dark-blue { fill: #0d4268; }
+      .light-blue { fill: #649cb2; }
+      .gold { fill: #dea951; }
+      .st-gold { stroke: #dea951; stroke-width: 8; stroke-linecap: round; fill: none; }
+      .st-blue { stroke: #0d4268; stroke-width: 12; stroke-linecap: round; fill: none; }
+      
+      /* 字体样式设置 */
+      .text-small { 
+        font-family: "KaiTi", "STKaiti", "楷体", "SimSun", serif; 
+        font-size: 32px; 
+        fill: #0d4268;
+        font-weight: bold;
+        letter-spacing: 4px;
+      }
+      .text-large { 
+        font-family: "Microsoft YaHei", "SimHei", "Heiti SC", sans-serif; 
+        font-size: 48px; 
+        fill: #0d4268;
+        font-weight: 900;
+        letter-spacing: 2px;
+      }
+    </style>
+  </defs>
+
+  <!-- 1. 外圈深蓝色部分 (圆弧) -->
+  <!-- 大概是从左下角起，绕一圈到右下角 -->
+  <path d="M 75 330 A 210 210 0 1 1 455 320" class="st-blue" fill="none" stroke-width="14" />
+
+  <!-- 2. 底部金色弧形 -->
+  <path d="M 80 360 Q 250 500 420 360" class="st-gold" stroke-width="14" />
+
+  <!-- 3. 中间深蓝色山峰/波浪形状 -->
+  <path d="M 75 330 
+           C 90 280, 130 270, 150 300 
+           C 180 340, 220 280, 300 300 
+           C 380 320, 440 330, 460 330
+           L 460 340
+           Q 300 320, 200 350
+           L 180 330
+           Z" 
+        class="dark-blue" />
+        
+  <!-- 4. 山峰上的金色线条 -->
+  <path d="M 150 300 
+           C 180 340, 220 280, 300 300 
+           C 350 312, 400 320, 430 325" 
+        fill="none" stroke="#dea951" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- 5. 右上角浅蓝色抽象图形 (类似鸟或手) -->
+  <!-- 上面的形状 -->
+  <path d="M 380 145 C 390 135, 430 130, 450 140 C 430 145, 420 155, 460 160 C 440 160, 400 155, 380 145 Z" class="light-blue" />
+  <!-- 下面的形状 -->
+  <path d="M 350 220 C 370 190, 420 170, 460 170 C 430 180, 410 200, 450 200 C 420 200, 380 230, 350 220 Z" class="light-blue" />
+
+  <!-- 6. 文字部分 -->
+  
+  <!-- 第一行书法字：商家服务好 -->
+  <!-- 注意：如果不安装具体书法字体，这里会显示为系统默认楷体或宋体 -->
+  <text x="240" y="160" text-anchor="middle" class="text-small" transform="rotate(-5 240 160)">商家服务好</text>
+  
+  <!-- 第二行书法字：用户少烦恼 -->
+  <text x="200" y="210" text-anchor="middle" class="text-small" transform="rotate(-2 200 210)">用户少烦恼</text>
+
+  <!-- 底部大字：便手生活 -->
+  <text x="265" y="415" text-anchor="middle" class="text-large">便手生活</text>
+
+</svg>
